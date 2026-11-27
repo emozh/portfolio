@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио Екатерины Можелянской. Презентации, отчёты, сайты, печатные материалы и инфографика.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Презентации — Екатерина Можелянская</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header shell">
+    <a class="name" href="#obo-mne">Екатерина Можелянская</a>
+    <nav aria-label="Разделы портфолио" class="navigation">
+      <a href="#prezentatsii" data-section="prezentatsii">Презентации</a>
+      <a href="#otchety" data-section="otchety">Отчёты</a>
+      <a href="#saity" data-section="saity">Сайты</a>
+      <a href="#pechat" data-section="pechat">Печатные материалы</a>
+      <a href="#infografika" data-section="infografika">Инфографика</a>
+      <a href="#obo-mne" data-section="obo-mne">Обо мне</a>
+    </nav>
+  </header>
+  <main id="main" class="shell" tabindex="-1"></main>
+  <footer class="site-footer shell">
+    <span>Графический и цифровой дизайн</span>
+    <div class="footer-links">
+      <a href="mailto:cookie-genius@mail.ru">Почта ↗</a>
+      <a href="https://t.me/ekaterina_mozhelyanskaya" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+    </div>
+  </footer>
+  <dialog class="viewer" aria-labelledby="viewer-title" id="viewer">
+    <div class="viewer-layout">
+      <header class="viewer-header">
+        <div><h2 id="viewer-title"></h2><p id="viewer-meta"></p></div>
+        <button type="button" id="viewer-close" class="close-button" aria-label="Закрыть просмотр">Закрыть <span aria-hidden="true">×</span></button>
+      </header>
+      <div class="viewer-stage">
+        <button type="button" class="slide-arrow previous" id="previous-slide" aria-label="Предыдущий слайд">←</button>
+        <figure><img id="viewer-image" alt=""><figcaption id="viewer-caption"></figcaption></figure>
+        <button type="button" class="slide-arrow next" id="next-slide" aria-label="Следующий слайд">→</button>
+      </div>
+      <div class="viewer-bottom">
+        <p id="viewer-counter" aria-live="polite" aria-atomic="true"></p>
+        <div id="viewer-thumbnails" class="viewer-thumbnails" aria-label="Выбрать слайд"></div>
+        <a id="viewer-original" target="_blank" rel="noopener noreferrer">Открыть изображение ↗</a>
+      </div>
+    </div>
+  </dialog>
+  <noscript><p class="shell">Для просмотра галереи включите JavaScript в браузере.</p></noscript>
+</body>
+</html>
